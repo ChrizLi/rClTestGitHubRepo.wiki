@@ -1,2 +1,2 @@
 To be linked from homepage
-Link to HomePage
+Link to HomePage [[GitHub.MyTestRepo.Wiki|Home]]
